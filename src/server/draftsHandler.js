@@ -1,3 +1,4 @@
+// HTTP handler for admin-only form drafts (`/drafts`).
 import * as blobStore from './blobStore.js'
 import { FormValidationError } from '../data/formValidation.js'
 import { applyCors } from './cors.js'

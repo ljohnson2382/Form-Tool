@@ -1,3 +1,4 @@
+// Reads, applies and stores the light or dark theme choice.
 export const THEME_STORAGE_KEY = 'form-builder-theme'
 const STORAGE_KEY = THEME_STORAGE_KEY
 

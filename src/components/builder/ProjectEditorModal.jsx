@@ -1,3 +1,4 @@
+// Dialog to create or edit one Project (a name plus a saved brand).
 import { useState } from 'react'
 import Modal from '../common/Modal'
 import Button from '../common/Button'

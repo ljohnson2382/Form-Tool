@@ -1,3 +1,4 @@
+// The form list: search, filter, sort, publish status, and actions (open, preview, publish, duplicate, import, export, delete).
 import { useEffect, useRef, useState } from 'react'
 import Button from '../components/common/Button'
 import Card from '../components/common/Card'

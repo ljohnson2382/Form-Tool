@@ -1,3 +1,4 @@
+// Opens the browser's IndexedDB database (forms, responses, publish state, app settings, projects) and namespaces it.
 const BASE_DB_NAME = 'form-builder-db'
 const DB_VERSION = 4
 

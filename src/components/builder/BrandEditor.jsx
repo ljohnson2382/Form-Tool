@@ -1,3 +1,4 @@
+// Brand fields (name, logos, backgrounds, accent color, presets, image upload) shared by a form's branding panel, Projects and app Settings.
 import { useEffect, useState } from 'react'
 import Card from '../common/Card'
 import { deriveColorScale } from '../../utils/colorScale'

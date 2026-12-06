@@ -1,0 +1,20 @@
+name: Check documentation
+on:
+  pull_request:
+    branches: [staging, main]
+permissions:
+  contents: read
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      # The generated reference pages (docs/reference/) must match the code. If this fails, run `node scripts/gen-docs.mjs` and commit the result.
+      - name: Documentation is current
+        run: node scripts/gen-docs.mjs --check
+      # The written documentation must still point at real files and names. If this fails, fix the document or the code in the same pull request.
+      - name: Documentation matches the code
+        run: node scripts/check-docs.mjs

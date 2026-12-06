@@ -1,3 +1,4 @@
+// Lists the submissions collected for one form.
 import { useEffect, useState } from 'react'
 import Button from '../components/common/Button'
 import Card from '../components/common/Card'

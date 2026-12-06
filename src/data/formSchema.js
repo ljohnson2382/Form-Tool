@@ -1,3 +1,4 @@
+// The form data model: question types, factories for forms, sections, items and projects, brand normalization and required-field validation.
 export const QUESTION_TYPES = {
   SECTION_HEADER: 'section_header',
   SHORT_TEXT: 'short_text',

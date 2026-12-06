@@ -1,3 +1,4 @@
+// Turns a project's `import.meta.glob` of brand folders into one-click brand presets.
 import { normalizeBrand } from '../data/formSchema.js'
 
 const BRANDS_PATH_SEGMENT = '/brands/'

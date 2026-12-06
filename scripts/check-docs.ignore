@@ -1,0 +1,7 @@
+# Names that look like paths but are file-name patterns, URL segments or storage paths, not files in this repository.
+token: .form.json
+token: .responses.json
+token: brands/
+token: brand.json
+token: image/
+token: projects.json

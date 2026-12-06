@@ -1,3 +1,4 @@
+// Renders one question as an input for respondents (and the read-only view in Preview and Responses).
 import { QUESTION_TYPES, normalizeScale, normalizeOptions } from '../../data/formSchema'
 
 const inputClass =

@@ -1,3 +1,4 @@
+// Modal dialog shell used by the other dialogs.
 import { useEffect, useRef } from 'react'
 
 export default function Modal({ open, onClose, title, children, maxWidthClassName = 'max-w-md' }) {

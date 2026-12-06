@@ -1,3 +1,4 @@
+// Button that switches between light and dark mode.
 import { useTheme } from '../context/ThemeContext'
 
 export default function ThemeToggle() {

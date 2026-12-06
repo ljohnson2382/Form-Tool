@@ -1,0 +1,10 @@
+{
+  "name": "Form-Tool (form-builder-kit)",
+  "packages": ["demo/package.json", "fill/package.json"],
+  "codeDirs": [["src", "\\.(jsx?|mjs)$"], ["demo/api", "\\.js$"], ["demo/src", "\\.(jsx?|mjs)$"], ["fill/src", "\\.(jsx?|mjs)$"], ["scripts", "\\.mjs$"]],
+  "mapDirs": [["src", "\\.(jsx?|mjs)$"], ["demo/api", "\\.js$"], ["demo/src", "\\.(jsx?|mjs)$"], ["fill/src", "\\.(jsx?|mjs)$"]],
+  "apiDirs": ["demo/api"],
+  "checks": "\\b(adminToken|requireAdmin)\\b",
+  "apiNote": "These files are the demo's Vercel function wrappers; each one is a one-line wrapper over a handler factory in src/server/. Whether a route needs the admin token is decided in the handler (src/server/*Handler.js), not here.",
+  "skip": []
+}

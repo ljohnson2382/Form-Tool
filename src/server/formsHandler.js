@@ -1,3 +1,4 @@
+// HTTP handler for published forms (`/forms`): public read, admin publish and unpublish.
 import * as blobStore from './blobStore.js'
 import { FormValidationError } from '../data/formValidation.js'
 import { applyCors } from './cors.js'

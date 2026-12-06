@@ -1,3 +1,4 @@
+// Dialog for the Builder's Split into Stages: assigns an audience to each section.
 import { useEffect, useState } from 'react'
 import Modal from '../common/Modal'
 import Button from '../common/Button'

@@ -1,3 +1,4 @@
+// Editor for one section: title, description and its list of questions, with move and delete.
 import { createItem } from '../../data/formSchema'
 import Button from '../common/Button'
 import Card from '../common/Card'

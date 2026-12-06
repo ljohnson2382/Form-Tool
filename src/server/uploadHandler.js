@@ -1,3 +1,4 @@
+// HTTP handler for admin-only image upload (`/upload`).
 import * as blobStore from './blobStore.js'
 import { applyCors } from './cors.js'
 

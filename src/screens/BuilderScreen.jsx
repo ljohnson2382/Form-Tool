@@ -1,3 +1,4 @@
+// The form editor: sections and questions, branding, save, deploy as a component, and Split into Stages.
 import { useEffect, useRef, useState } from 'react'
 import Button from '../components/common/Button'
 import Card from '../components/common/Card'

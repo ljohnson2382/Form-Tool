@@ -1,3 +1,4 @@
+// Reads and saves the admin app's own brand override.
 import { openDb, promisifyRequest } from './db'
 import { normalizeBrand } from '../data/formSchema'
 import { getApiBaseUrl, getAdminToken, hasBackend, isBackendReadOnly } from './backendConfig'
