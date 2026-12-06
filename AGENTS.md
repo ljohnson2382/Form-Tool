@@ -52,6 +52,8 @@ Start with [docs/overview.md](docs/overview.md), then [docs/architecture.md](doc
 - Decisions go in [docs/decisions.md](docs/decisions.md) with the date and who decided.
 - A feature is *built* when merged and *verified* only when checked running; write which one you mean.
 
-## Branches
+## Branches and environment
 
-This repository has only `main`. Pull requests go to `main` until the owner creates a `staging` branch.
+- `main` is what the Forms app installs for production; `staging` is for testing a kit change through Forms staging (install `github:ljohnson2382/Form-Tool#staging`).
+- Pull requests go into `staging`. Promotion to `main` is a separate, owner-approved step.
+- The GitHub environment `staging` points at the `staging` branch page. The repository has no deployment of its own.
