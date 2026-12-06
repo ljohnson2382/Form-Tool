@@ -1,0 +1,36 @@
+name: Staging preview
+# Builds the demo admin app from the staging branch and publishes it to GitHub Pages so a kit change can be tried in a browser before it is promoted to main. The demo has no backend: forms live in the visitor's own browser storage.
+on:
+  push:
+    branches: [staging]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: staging-preview
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: staging
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      # The root install runs the kit's prepare script, which builds dist/ for the demo to consume.
+      - run: npm ci
+      - run: npm --prefix demo ci
+      - run: npm --prefix demo run build
+        env:
+          VITE_BASE: /Form-Tool/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: demo/dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

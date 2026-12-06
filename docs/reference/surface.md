@@ -69,3 +69,4 @@ Scripts, dependencies, settings, workflows and infrastructure, read from the rep
 | File | Name | Triggers | Secrets used (names) | Variables used (names) |
 |---|---|---|---|---|
 | .github/workflows/check-docs.yml | Check documentation | pull_request |  |  |
+| .github/workflows/staging-preview.yml | Staging preview | push, workflow_dispatch |  |  |
