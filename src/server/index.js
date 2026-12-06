@@ -1,3 +1,4 @@
+// The kit's public server API: handler factories, the Azure Functions adapter and the reference `blobStore`.
 export { createFormsHandler } from './formsHandler.js'
 export { createResponsesHandler } from './responsesHandler.js'
 export { createDraftsHandler } from './draftsHandler.js'

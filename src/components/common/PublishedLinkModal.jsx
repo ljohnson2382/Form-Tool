@@ -1,3 +1,4 @@
+// Dialog shown after publishing, with the shareable fill link.
 import { useState } from 'react'
 import Modal from './Modal'
 import Button from './Button'

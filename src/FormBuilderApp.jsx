@@ -1,3 +1,4 @@
+// The kit's one mount point: chooses the admin or respondent shell from `mode`, configures storage and the backend, and routes between screens.
 import { useEffect, useMemo, useState } from 'react'
 import { ThemeProvider, useTheme } from './context/ThemeContext'
 import { BrandProvider, mergeBrandLayers, useBrand } from './context/BrandContext'

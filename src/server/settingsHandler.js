@@ -1,3 +1,4 @@
+// HTTP handler for the app brand singleton (`/settings`): public read, admin write.
 import * as blobStore from './blobStore.js'
 import { applyCors } from './cors.js'
 

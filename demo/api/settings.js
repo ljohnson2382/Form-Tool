@@ -1,3 +1,4 @@
+// Demo function wrapper for `/api/settings`.
 import { createSettingsHandler, cosmosStore } from 'form-builder-kit/server'
 
 export default createSettingsHandler({

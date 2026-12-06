@@ -1,3 +1,4 @@
+// Light and dark theme state, shared through React context.
 import { createContext, useContext, useEffect, useState } from 'react'
 import { applyTheme, getInitialTheme, hasStoredTheme, saveTheme } from '../utils/theme'
 

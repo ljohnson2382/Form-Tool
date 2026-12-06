@@ -1,3 +1,4 @@
+// Editor for one question: text, hint, required flag and the options that belong to its type.
 import { QUESTION_TYPES, QUESTION_TYPE_LABELS, MAX_SCALE_POINTS } from '../../data/formSchema'
 import Button from '../common/Button'
 

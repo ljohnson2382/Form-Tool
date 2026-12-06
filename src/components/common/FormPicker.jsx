@@ -1,3 +1,4 @@
+// Drop-down list of all forms, used to switch to another form from inside a screen.
 import { useEffect, useState } from 'react'
 import { listForms } from '../../utils/formStore'
 

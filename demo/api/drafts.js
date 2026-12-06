@@ -1,3 +1,4 @@
+// Demo function wrapper for `/api/drafts`.
 import { createDraftsHandler, cosmosStore } from 'form-builder-kit/server'
 
 export default createDraftsHandler({

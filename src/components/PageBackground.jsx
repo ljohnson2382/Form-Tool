@@ -1,3 +1,4 @@
+// Full-page background from the active brand (image or solid color), with a neutral fallback.
 import { useTheme } from '../context/ThemeContext'
 import { useBrand } from '../context/BrandContext'
 

@@ -1,3 +1,4 @@
+// Read-only preview of a form as a respondent would see it.
 import { useEffect, useState } from 'react'
 import Button from '../components/common/Button'
 import Card from '../components/common/Card'

@@ -1,3 +1,4 @@
+// Demo function wrapper for `/api/projects`.
 import { createProjectsHandler, cosmosStore } from 'form-builder-kit/server'
 
 export default createProjectsHandler({

@@ -1,3 +1,4 @@
+// Plain bordered container used across screens.
 export default function Card({ className = '', children, ...props }) {
   return (
     <div

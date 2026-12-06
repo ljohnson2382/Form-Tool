@@ -1,3 +1,4 @@
+// Confirmation dialog for destructive actions.
 import Modal from './Modal'
 import Button from './Button'
 

@@ -1,3 +1,4 @@
+// The kit's public browser API: everything a consuming project may import from `form-builder-kit`.
 import './styles.css'
 
 export { default as FormBuilderApp, MODES } from './FormBuilderApp.jsx'

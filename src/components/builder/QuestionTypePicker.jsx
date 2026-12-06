@@ -1,3 +1,4 @@
+// Type selector and Add button that put a new question of the chosen type into a section.
 import { useState } from 'react'
 import { QUESTION_TYPES, QUESTION_TYPE_LABELS } from '../../data/formSchema'
 import Button from '../common/Button'
