@@ -52,6 +52,9 @@ Start with [docs/overview.md](docs/overview.md), then [docs/architecture.md](doc
 - Decisions go in [docs/decisions.md](docs/decisions.md) with the date and who decided.
 - A feature is *built* when merged and *verified* only when checked running; write which one you mean.
 
-## Branches
+## Branches and environment
 
-This repository has only `main`. Pull requests go to `main` until the owner creates a `staging` branch.
+- `main` is what the Forms app installs for production; `staging` is for testing a kit change through Forms staging (install `github:ljohnson2382/Form-Tool#staging`).
+- Pull requests go into `staging`. Promotion to `main` is a separate, owner-approved step.
+- The GitHub environment `staging` is the preview site: every push to `staging` runs `.github/workflows/staging-preview.yml`, which builds `demo/` and publishes it to GitHub Pages. The environment URL is the site. It has no backend; forms live in the visitor's browser storage.
+- Preview limits: the site is served under `/Form-Tool/`, but share links and stage-to-stage navigation (`fillUrlFor` in `src/utils/fillLink.js`) build URLs from the site root, so they do not resolve there. Everything else works.
